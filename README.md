@@ -1,36 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎯 Aim Trainer - Legion Gaming
 
-## Getting Started
+Een moderne aim training game gebouwd met Next.js, React en TypeScript. Train je precisie en snelheid door zo snel mogelijk op doelen te klikken!
 
-First, run the development server:
+## 📋 Overzicht
 
+Aim Trainer is een interactieve web applicatie ontwikkeld voor Legion Gaming. Het spel test je precisie en reactiesnelheid door binnen 30 seconden zoveel mogelijk doelen te raken. Doelen verschijnen willekeurig op het scherm en verdwijnen automatisch na 1 seconde.
+
+## ✨ Features
+
+- **30 Seconden Gameplay**: Intensieve training sessies van 30 seconden
+- **Dynamische Targets**: Doelen verschijnen willekeurig en verdwijnen automatisch na 1 seconde
+- **Score Tracking**: Houd je score en high score bij
+- **Leaderboard**: Top 10 scores worden opgeslagen in localStorage
+- **Mooie UI**: Moderne gradient design met animaties en effecten
+- **Responsive Design**: Werkt op verschillende schermformaten
+- **LocalStorage Persistence**: Scores worden lokaal opgeslagen
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15.5.4 (App Router)
+- **UI Library**: React 19.1.0
+- **Styling**: Tailwind CSS 4
+- **Language**: TypeScript 5
+- **Build Tool**: Turbopack
+
+## 🚀 Installatie
+
+### Vereisten
+
+- Node.js 18+ 
+- npm, yarn, pnpm of bun
+
+### Stappen
+
+1. Clone de repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd rosh-minigame
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Installeer dependencies:
+```bash
+npm install
+# of
+yarn install
+# of
+pnpm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Start de development server:
+```bash
+npm run dev
+# of
+yarn dev
+# of
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in je browser
 
-## Learn More
+## 📖 Gebruik
 
-To learn more about Next.js, take a look at the following resources:
+1. **Start het spel**: Klik op "START TRAINING" op het hoofdmenu
+2. **Wacht op countdown**: Het spel begint met een 3-2-1 countdown
+3. **Klik op doelen**: Klik zo snel mogelijk op de rode cirkels die verschijnen
+4. **Bekijk je score**: Na 30 seconden zie je je eindscore
+5. **Voeg toe aan leaderboard**: Bij een hoge score kun je je naam invoeren voor het scoreboard
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structuur
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+rosh-minigame/
+├── app/
+│   ├── page.tsx          # Hoofdpagina die AimTrainer component rendert
+│   ├── layout.tsx        # Root layout
+│   └── globals.css       # Global styles
+├── components/
+│   └── AimTrainer.tsx    # Hoofdcomponent met alle game logica
+├── public/               # Statische assets
+├── package.json          # Dependencies en scripts
+└── README.md            # Deze file
+```
 
-## Deploy on Vercel
+## 🎮 Game Mechanica
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Spelduur**: 30 seconden
+- **Target grootte**: 50x50 pixels
+- **Target lifetime**: 1 seconde (verdwijnt automatisch)
+- **Spawn delay**: 300ms tussen targets
+- **Score**: +1 per geraakt doel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Development Scripts
+
+```bash
+# Development server met Turbopack
+npm run dev
+
+# Production build
+npm run build
+
+# Start production server
+npm start
+
+# Linting
+npm run lint
+```
+
+## 📝 Game States
+
+Het spel heeft verschillende states:
+- `waiting`: Hoofdmenu
+- `countdown`: 3-2-1 countdown voor start
+- `playing`: Actief spel
+- `gameOver`: Eindscherm met score
+- `scoreboard`: Leaderboard weergave
+
+## 💾 Data Opslag
+
+Scores worden opgeslagen in browser localStorage:
+- `aimTrainerHighScore`: Hoogste score
+- `aimTrainerScoreboard`: Array met top 10 scores
+
+## 🎨 Styling
+
+De applicatie gebruikt Tailwind CSS met:
+- Gradient backgrounds (slate-900, purple-900, blue-900)
+- Glassmorphism effecten (backdrop-blur)
+- Animaties en transitions
+- Responsive design met mobile-first approach
+
+## 📄 Licentie
+
+Dit project is privé en eigendom van Legion Gaming.
+
+## 👥 Credits
+
+Ontwikkeld voor en door Legion Gaming - Het ultieme platform voor precisie training.
